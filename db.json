@@ -1,0 +1,22 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Getting Started with React & Axios",
+      "author": "Deepanjana Basu",
+      "content": "React makes building interactive user interfaces straightforward with components and state. Pairing React with Axios helps cleanly handle GET, POST, PUT, and DELETE requests against a REST or mock API like JSON Server.",
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80",
+      "videoUrl": "",
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "2",
+      "title": "Sample Video Post Demo",
+      "author": "Tech Notes",
+      "content": "Blog posts can also embed MP4 videos or YouTube links alongside text and images. Keep posts concise and well within the 1000-word limit.",
+      "imageUrl": "",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "createdAt": "2026-12-11"
+    }
+  ]
+}
